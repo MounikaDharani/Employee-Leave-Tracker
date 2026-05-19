@@ -1,0 +1,43 @@
+pipeline {
+
+    agent any
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                echo 'Fetching code from GitHub'
+            }
+        }
+
+        stage('Install Dependencies') {
+            steps {
+                echo 'No dependencies required'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo 'Build Successful'
+            }
+        }
+
+        stage('Archive Artifacts') {
+            steps {
+                archiveArtifacts artifacts: '*.html,*.css,*.js'
+            }
+        }
+    }
+
+    post {
+
+        success {
+            echo 'Build completed successfully'
+        }
+
+        failure {
+            echo 'Build failed'
+        }
+
+    }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Leave Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Employee Leave Tracker</h1>
+
+<form id="leaveForm">
+
+<input type="text"
+id="empId"
+placeholder="Employee ID"
+required>
+
+<input type="text"
+id="empName"
+placeholder="Employee Name"
+required>
+
+<select id="leaveType" required>
+
+<option value="">Select Leave Type</option>
+
+<option>Casual Leave</option>
+
+<option>Sick Leave</option>
+
+<option>Annual Leave</option>
+
+</select>
+
+<input type="date"
+id="fromDate"
+required>
+
+<input type="date"
+id="toDate"
+required>
+
+<button type="submit">
+Submit Leave
+</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Leave Type</th>
+<th>From Date</th>
+<th>To Date</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="leaveTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
